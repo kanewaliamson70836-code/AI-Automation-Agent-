@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Automation Agent</title>
+<link rel="icon" href="/static/logo.svg">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="gate" hidden></div>
+<div id="shell" hidden>
+  <aside>
+    <div class="brandmark"><img src="/static/logo.svg" alt="" width="44" height="44"><div><b>Buddy</b><small>AI Automation Agent</small></div></div>
+    <nav id="tabs"></nav>
+    <button id="logout" class="ghost">Sign out</button>
+  </aside>
+  <div class="content">
+    <header><h1 id="heading"></h1><button id="bell" aria-label="Notifications">Alerts <span id="count">0</span></button><select id="brand" aria-label="Workspace"></select></header>
+    <div id="msg" role="status" hidden></div>
+    <main id="main"></main>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
